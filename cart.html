@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart | Uamore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #fffafa;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+    }
+
+    .cart-container {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .cart-container h2 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      color: #b30059;
+      margin-bottom: 30px;
+    }
+
+    .cart-items {
+      margin-bottom: 30px;
+    }
+
+    .cart-items li {
+      list-style: none;
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .checkout-btn {
+      background-color: #b30059;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .checkout-btn:hover {
+      background-color: #8c0047;
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      text-align: center;
+      background-color: #fff0f5;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<!-- Cart Content -->
+<div class="cart-container">
+  <h2>Your Cart</h2>
+  <ul class="cart-items" id="cartItems">
+    <!-- Items will be inserted here -->
+  </ul>
+  <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<!-- Footer -->
+<footer>
+  © 2025 Uamore. All rights reserved.
+</footer>
+
+<!-- JavaScript -->
+<script>
+  // Load cart from localStorage
+  const cartList = JSON.parse(localStorage.getItem("uamoreCart")) || [];
+  const cartItems = document.getElementById("cartItems");
+
+  if (cartList.length === 0) {
+    cartItems.innerHTML = "<p style='text-align:center;'>Your cart is empty.</p>";
+  } else {
+    cartList.forEach((item, index) => {
+      const li = document.createElement("li");
+      li.innerHTML = `${item} <span onclick="removeItem(${index})" style="cursor:pointer; color: red;">❌</span>`;
+      cartItems.appendChild(li);
+    });
+  }
+
+  function checkout() {
+    alert("🎉 Order placed successfully!");
+    localStorage.removeItem("uamoreCart");
+    window.location.reload();
+  }
+
+  function removeItem(index) {
+    cartList.splice(index, 1);
+    localStorage.setItem("uamoreCart", JSON.stringify(cartList));
+    window.location.reload();
+  }
+</script>
+
+</body>
+</html>

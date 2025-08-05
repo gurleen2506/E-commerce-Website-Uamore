@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Uamore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #fffafa;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #b30059;
+    }
+
+    .checkout-container {
+      max-width: 600px;
+      margin: 60px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      color: #b30059;
+      margin-bottom: 30px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    .btn-submit {
+      background-color: #b30059;
+      color: white;
+      border: none;
+      padding: 14px;
+      width: 100%;
+      border-radius: 25px;
+      margin-top: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn-submit:hover {
+      background-color: #8c0047;
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      text-align: center;
+      background-color: #fff0f5;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<div class="checkout-container">
+  <h2>Checkout</h2>
+  <form id="orderForm">
+    <label>Full Name</label>
+    <input type="text" name="name" required />
+
+    <label>Email</label>
+    <input type="email" name="email" required />
+
+    <label>Gender</label>
+    <select name="gender" required>
+      <option value="" disabled selected>Select Gender</option>
+      <option>Female</option>
+      <option>Male</option>
+      <option>Other</option>
+    </select>
+
+    <label>Address</label>
+    <textarea name="address" rows="4" required></textarea>
+
+    <input type="hidden" name="items" id="cartItemsField" />
+
+    <button type="submit" class="btn-submit">Place Order</button>
+  </form>
+</div>
+
+<footer>
+  © 2025 Uamore. All rights reserved.
+</footer>
+
+<script>
+  const cart = JSON.parse(localStorage.getItem("uamoreCart")) || [];
+  document.getElementById("cartItemsField").value = cart.join(", ");
+
+  document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const form = e.target;
+
+    fetch("https://script.google.com/macros/s/AKfycbyXckkXYUBW9WR42sQXOAdgYncKJkUpekfx7CLHfOXBB16VxQOBJ-ta0jm_nuFphxAjCw/exec", {
+        method: "POST",
+        body: new FormData(form)
+      
+    })
+    .then(() => {
+      alert("🎉 Order placed successfully!");
+      form.reset();
+      localStorage.removeItem("uamoreCart");
+      window.location.href = "thankyou.html"; // optional redirect
+    })
+    .catch(() => alert("❌ Failed. Please try again."));
+  });
+</script>
+
+</body>
+</html>

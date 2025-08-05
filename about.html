@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Uamore Perfumes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #fffafa;
+      color: #2e2e2e;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #b30059;
+    }
+
+    .about-section {
+      padding: 80px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #fff0f5, #fff9f9);
+    }
+
+    .about-text {
+      flex: 1 1 400px;
+      max-width: 600px;
+    }
+
+    .about-text h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      color: #b30059;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .about-image {
+      flex: 1 1 300px;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #fff0f5;
+      font-size: 14px;
+      color: #555;
+      border-top: 1px solid #eee;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        padding: 60px 20px;
+      }
+
+      .about-text h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <div class="about-text">
+    <h1>About Uamore</h1>
+    <p><strong>Uamore</strong> is a luxury perfume brand born from a desire to translate emotion into scent. Each bottle tells a story—crafted with care, elegance, and timeless artistry. We believe a fragrance should do more than smell exquisite—it should evoke memories, inspire confidence, and speak to the soul.</p>
+    <p>Our perfumes are designed for those who seek beauty in every detail—those who appreciate the delicate balance of tradition and innovation. At Uamore, every note, every drop, and every design choice is a tribute to individuality and self-expression.</p>
+    <p>We are more than a brand—we are a journey into elegance, sophistication, and unforgettable olfactory experiences.</p>
+  </div>
+  <div class="about-image">
+    <img src="https://media.istockphoto.com/id/1059544212/photo/perfume.jpg?s=612x612&w=0&k=20&c=UxtR6J4TLNlifmF9lVRQFsdBaUaID_GGgD9Y0Jsmc2I=" alt="Luxury Perfume">
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 Uamore. All rights reserved. | Where scent meets soul.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | Uamore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(to right, #fff0f5, #ffe6f0);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #b30059;
+    }
+
+    .thankyou-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: #b30059;
+    }
+    p {
+      font-size: 20px;
+      margin-top: 15px;
+      color: #444;
+    }
+    .back-btn {
+      margin-top: 30px;
+      background-color: #b30059;
+      color: white;
+      padding: 14px 35px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+    .back-btn:hover {
+      background-color: #8c0047;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff0f5;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<div class="thankyou-container">
+  <h1>Thank You 💖</h1>
+  <p>Your order has been placed successfully.<br>We'll pamper your senses very soon!</p>
+  <a href="index.html" class="back-btn">Return to Home</a>
+</div>
+
+<footer>
+  © 2025 Uamore. All rights reserved.
+</footer>
+
+</body>
+</html>

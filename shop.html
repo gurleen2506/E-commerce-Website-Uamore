@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uamore | Shop Perfumes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #fff5f5;
+      color: #2e2e2e;
+    }
+
+    /* HEADER */
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #b30059;
+    }
+
+    /* MAIN */
+    .shop-header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+    .shop-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      color: #b30059;
+      margin-bottom: 10px;
+    }
+    .shop-header p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .filters select {
+      padding: 10px 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      background: white;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+      padding: 0 40px 60px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+      
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .product-name {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .price {
+      color: #b30059;
+      font-size: 16px;
+      margin: 8px 0;
+    }
+    .add-cart-btn {
+      padding: 10px 20px;
+      border: none;
+      background-color: #b30059;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+    .add-cart-btn:hover {
+      background-color: #8c0047;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #fff0f5;
+      font-size: 14px;
+      color: #555;
+      border-top: 1px solid #eee;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<section class="shop-header">
+  <h1>Shop Our Collection</h1>
+  <p>Luxury fragrances crafted to capture your essence.</p>
+</section>
+
+<div class="filters">
+  <select>
+    <option selected disabled>Filter by Category</option>
+    <option>Floral</option>
+    <option>Woody</option>
+    <option>Fresh</option>
+    <option>Oriental</option>
+  </select>
+
+  <select>
+    <option selected disabled>Sort by Price</option>
+    <option>Low to High</option>
+    <option>High to Low</option>
+  </select>
+</div>
+
+<section class="products-grid">
+  <div class="product-card">
+    <img src=https://i0.wp.com/elegance-suisse.ch/wp-content/uploads/About-fine-perfumery-luxury-perfume.jpg?resize=1000%2C1328&ssl=1 alt="Perfume">
+    <div class="product-name">Rose Whisper</div>
+    <div class="price">₹2,999</div>
+    <button class="add-cart-btn">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMVWL4L-Qt2FwhfJ2kFrVtV6byHCKfZatZ2Q&s alt="Perfume">
+    <div class="product-name">Eterno Bloom</div>
+    <div class="price">₹3,499</div>
+    <button class="add-cart-btn">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkpWi21SV0yJEaEXap2ENpr589glRddpVslA&s" alt="Perfume">
+    <div class="product-name">Mystique Dusk</div>
+    <div class="price">₹4,199</div>
+    <button class="add-cart-btn">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToD7ZzJqLHdlMRptuxlktdpeTUg2XfaHLYFw&s" alt="Perfume">
+    <div class="product-name">Velvet Aura</div>
+    <div class="price">₹3,799</div>
+    <button class="add-cart-btn">Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 Uamore. All rights reserved.
+</footer>
+<script>
+  document.querySelectorAll('.add-cart-btn').forEach(button => {
+    button.addEventListener('click', function () {
+      const itemName = this.closest('.product-card').querySelector('.product-name').innerText;
+
+      let cart = JSON.parse(localStorage.getItem("uamoreCart")) || [];
+      cart.push(itemName);
+      localStorage.setItem("uamoreCart", JSON.stringify(cart));
+
+      alert('✅ Added to Cart!');
+    });
+  });
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uamore Luxury Perfumes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(to right, #fff5f5, #ffe4e1);
+      color: #2e2e2e;
+    }
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #b30059;
+      font-weight: bold;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+    }
+    .hero {
+      display: flex;
+  
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      background-image: url('https://irfe.com/wp-content/uploads/2024/07/Unraveling-the-Pheromone-Perfume-Meaning_-How-It-Works-and-Its-Effects-275660439.jpg');
+      background-size: 100% 100%;
+      background-position: center;
+      width:100%;
+      height: 100vh;
+      background-repeat: no-repeat;
+
+    }
+    
+    .btn {
+      background:goldenrod;
+      color: white;
+      padding: 14px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      margin-left: 600px;
+      margin-top:735px;
+    }
+    .btn:hover {
+      background:white;
+      color:goldenrod
+    }
+    .featured-products {
+      padding: 60px 20px;
+      background-color: #fff9f9;
+      text-align: center;
+    }
+    .featured-products h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+    }
+    .product-card img {
+      width: 100%;
+      height:33vh;
+      border-radius: 12px;
+    }
+    .product-name {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .price {
+      color: #b30059;
+      margin: 8px 0;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: white;
+      font-size: 14px;
+      color: #555;
+    }
+    @media (max-width: 768px) {
+      .products {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Uamore</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="thankyou.html">Thankyou</a>
+  </nav>
+</header>
+
+<section class="hero">
+  
+  <button class="btn">Shop Now</button>
+</section>
+
+<section class="featured-products">
+  <h2>Featured Perfumes</h2>
+  <div class="products">
+    <div class="product-card">
+      <img src=data:image/jpeg;base64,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 alt="Perfume 1">
+      <div class="product-name">Eterno Bloom</div>
+      <div class="price">₹3,299</div>
+    </div>
+    <div class="product-card">
+      <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTri8UIfsG_HHlte_vH4iKrR2CZVteJ9cy19g&s alt="Perfume 2">
+      <div class="product-name">Velvet Aura</div>
+      <div class="price">₹4,499</div>
+    </div>
+    <div class="product-card">
+      <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTflHYxkrYlYbGvo02hl8kTdWLHWRErClNsRw&s alt="Perfume 3">
+      <div class="product-name">Mystique Dusk</div>
+      <div class="price">₹3,999</div>
+    </div>
+  </div>
+</section>
+
+<footer style="background-color: #fff0f5; color: #333; padding: 50px 20px; font-family: 'Open Sans', sans-serif; border-top: 1px solid #eee;">
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+    
+    <div style="flex: 1 1 200px;">
+      <h3 style="font-family: 'Playfair Display', serif; color: #b30059;">Uamore</h3>
+      <p style="font-size: 14px; line-height: 1.6;">Where scent becomes a story. Discover timeless fragrances that define elegance and self-expression.</p>
+    </div>
+
+    <div style="flex: 1 1 150px;">
+      <h4 style="color: #b30059; margin-bottom: 10px;">Quick Links</h4>
+      <ul style="list-style: none; padding: 0; font-size: 14px;">
+        <li><a href="#" style="text-decoration: none; color: #333;">Home</a></li>
+        <li><a href="#" style="text-decoration: none; color: #333;">Shop</a></li>
+        <li><a href="#" style="text-decoration: none; color: #333;">About</a></li>
+        <li><a href="#" style="text-decoration: none; color: #333;">Contact</a></li>
+      </ul>
+    </div>
+
+    <div style="flex: 1 1 200px;">
+      <h4 style="color: #b30059; margin-bottom: 10px;">Contact</h4>
+      <p style="font-size: 14px; line-height: 1.6;">Email: support@uamore.com<br>Phone: +91 98765 43210<br>Location: Mumbai, India</p>
+    </div>
+
+    <div style="flex: 1 1 150px;">
+      <h4 style="color: #b30059; margin-bottom: 10px;">Follow Us</h4>
+      <div style="display: flex; gap: 10px;">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="24" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" width="24" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="24" alt="Twitter"></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="text-align: center; font-size: 13px; color: #777; margin-top: 30px;">
+    © 2025 Uamore. All rights reserved. | Designed with elegance 
+  </div>
+</footer>
+
+
+</body>
+</html>
